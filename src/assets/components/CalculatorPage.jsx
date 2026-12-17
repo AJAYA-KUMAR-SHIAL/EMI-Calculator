@@ -112,7 +112,7 @@ const CalculatorPage = () => {
 
               <div>
                 <h2 className="text-white font-bold text-xl">
-                  FinCalc
+                  AKS Loan Calculator
                 </h2>
 
                 <p className="text-slate-400 text-xs">
